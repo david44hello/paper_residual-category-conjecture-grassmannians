@@ -1,0 +1,2 @@
+ONE Gr(18,30) Z0=0xea79d4f p=15 states=4400001 base=2909004 short_states=108 short_base=17 period_drops=108 violations=0
+DONE

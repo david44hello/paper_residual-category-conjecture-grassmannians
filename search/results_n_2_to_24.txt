@@ -1,0 +1,111 @@
+Gr(2,4) short=1 R=2 max_states=4 states=4 base=3 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,6) short=1 R=3 max_states=6 states=6 base=5 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(3,6) short=1 R=2 max_states=5 states=5 base=4 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,6) short=1 R=3 max_states=9 states=9 base=6 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,8) short=1 R=4 max_states=8 states=8 base=7 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,8) short=2 R=6 max_states=20 states=26 base=20 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,8) short=1 R=4 max_states=16 states=16 base=10 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(3,9) short=1 R=3 max_states=8 states=8 base=7 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,9) short=1 R=3 max_states=14 states=14 base=10 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,10) short=1 R=5 max_states=10 states=10 base=9 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,10) short=2 R=10 max_states=38 states=68 base=53 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(5,10) short=1 R=2 max_states=7 states=7 base=6 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,10) short=2 R=10 max_states=58 states=100 base=66 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(8,10) short=1 R=5 max_states=25 states=25 base=15 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,12) short=1 R=6 max_states=12 states=12 base=11 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(3,12) short=1 R=4 max_states=11 states=11 base=10 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,12) short=3 R=15 max_states=58 states=117 base=96 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,12) short=5 R=24 max_states=125 states=318 base=237 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(8,12) short=3 R=15 max_states=123 states=231 base=145 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(9,12) short=1 R=4 max_states=30 states=30 base=20 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(10,12) short=1 R=6 max_states=36 states=36 base=21 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,14) short=1 R=7 max_states=14 states=14 base=13 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,14) short=3 R=21 max_states=88 states=228 base=185 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,14) short=5 R=35 max_states=266 states=1046 base=756 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(7,14) short=1 R=2 max_states=9 states=9 base=8 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(8,14) short=5 R=35 max_states=414 states=1585 base=969 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(10,14) short=3 R=21 max_states=262 states=613 base=347 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,14) short=1 R=7 max_states=49 states=49 base=28 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(3,15) short=1 R=5 max_states=14 states=14 base=13 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(5,15) short=1 R=3 max_states=12 states=12 base=11 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,15) short=2 R=10 max_states=246 states=306 base=240 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(9,15) short=2 R=10 max_states=553 states=653 base=423 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(10,15) short=1 R=3 max_states=27 states=27 base=21 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,15) short=1 R=5 max_states=55 states=55 base=35 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,16) short=1 R=8 max_states=16 states=16 base=15 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,16) short=4 R=28 max_states=117 states=326 base=273 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,16) short=7 R=56 max_states=472 states=2564 base=1841 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(8,16) short=10 R=70 max_states=874 states=4656 base=3169 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(10,16) short=7 R=56 max_states=1013 states=5162 base=2953 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,16) short=4 R=28 max_states=453 states=1113 base=604 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(14,16) short=1 R=8 max_states=64 states=64 base=36 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,18) short=1 R=9 max_states=18 states=18 base=17 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(3,18) short=1 R=6 max_states=17 states=17 base=16 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,18) short=4 R=36 max_states=159 states=540 base=446 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,18) short=12 R=96 max_states=849 states=5572 base=4277 short_states=3 short_base=1 period_drops=0 violations=0
+   Z0=0xe07 p=9 states=707 base=455 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x160b p=9 states=654 base=454 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x1a0d p=9 states=645 base=451 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x2613 p=9 states=575 base=440 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x2a15 p=9 states=565 base=436 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x30c3 p=6 states=849 base=687 short_states=3 short_base=1 period_drops=0 violations=0
+   Z0=0x3219 p=9 states=503 base=413 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x4623 p=9 states=398 base=345 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x4a25 p=9 states=439 base=384 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x5145 p=6 states=99 base=88 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x5229 p=9 states=124 base=111 short_states=0 short_base=0 period_drops=0 violations=0
+   Z0=0x9249 p=3 states=14 base=13 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(8,18) short=14 R=126 max_states=1925 states=19123 base=12695 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(9,18) short=4 R=20 max_states=4499 states=4853 base=3360 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(10,18) short=14 R=126 max_states=3027 states=29957 base=16568 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,18) short=12 R=96 max_states=3117 states=16179 base=8880 short_states=12 short_base=2 period_drops=0 violations=0
+Gr(14,18) short=4 R=36 max_states=814 states=2363 base=1196 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(15,18) short=1 R=6 max_states=91 states=91 base=56 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(16,18) short=1 R=9 max_states=81 states=81 base=45 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,20) short=1 R=10 max_states=20 states=20 base=19 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,20) short=5 R=45 max_states=197 states=704 base=595 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(5,20) short=1 R=4 max_states=17 states=17 base=16 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,20) short=12 R=120 max_states=1114 states=10087 base=7470 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(8,20) short=22 R=210 max_states=4703 states=54859 base=36695 short_states=12 short_base=3 period_drops=0 violations=0
+Gr(10,20) short=27 R=256 max_states=6341 states=93492 base=57747 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,20) short=22 R=210 max_states=13367 states=119105 base=62521 short_states=30 short_base=5 period_drops=0 violations=0
+Gr(14,20) short=12 R=120 max_states=4793 states=38753 base=18653 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(15,20) short=1 R=4 max_states=77 states=77 base=56 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(16,20) short=5 R=45 max_states=1254 states=3773 base=1836 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(18,20) short=1 R=10 max_states=100 states=100 base=55 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(3,21) short=1 R=7 max_states=20 states=20 base=19 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,21) short=3 R=21 max_states=1443 states=2348 base=1880 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(7,21) short=1 R=3 max_states=16 states=16 base=15 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(9,21) short=5 R=35 max_states=11765 states=27641 base=19291 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,21) short=5 R=35 max_states=23209 states=57670 base=33944 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(14,21) short=1 R=3 max_states=44 states=44 base=36 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(15,21) short=3 R=21 max_states=7056 states=11133 base=6094 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(18,21) short=1 R=7 max_states=140 states=140 base=84 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,22) short=1 R=11 max_states=22 states=22 base=21 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,22) short=5 R=55 max_states=251 states=1055 base=880 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,22) short=15 R=165 max_states=1609 states=18176 base=13348 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(8,22) short=30 R=330 max_states=6199 states=130957 base=84225 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(10,22) short=42 R=462 max_states=14036 states=387397 base=234504 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(11,22) short=1 R=2 max_states=13 states=13 base=12 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,22) short=42 R=462 max_states=22153 states=622336 base=309642 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(14,22) short=30 R=330 max_states=18390 states=362456 base=175050 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(16,22) short=15 R=165 max_states=8980 states=88318 base=40548 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(18,22) short=5 R=55 max_states=2025 states=6941 base=3215 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(20,22) short=1 R=11 max_states=121 states=121 base=66 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(2,24) short=1 R=12 max_states=24 states=24 base=23 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(3,24) short=1 R=8 max_states=23 states=23 base=22 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(4,24) short=6 R=66 max_states=298 states=1302 base=1106 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(6,24) short=22 R=244 max_states=4155 states=34238 base=26527 short_states=9 short_base=3 period_drops=0 violations=0
+Gr(8,24) short=43 R=495 max_states=27869 states=276342 base=192312 short_states=21 short_base=5 period_drops=0 violations=0
+Gr(9,24) short=7 R=56 max_states=39785 states=130263 base=90055 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(10,24) short=66 R=792 max_states=27356 states=1186590 base=698131 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(12,24) short=88 R=988 max_states=279111 states=3019972 base=1708606 short_states=262 short_base=42 period_drops=0 violations=0
+Gr(14,24) short=66 R=792 max_states=58870 states=2525648 base=1174162 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(15,24) short=7 R=56 max_states=103574 states=341525 base=187313 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(16,24) short=43 R=495 max_states=143145 states=1116641 base=508387 short_states=92 short_base=11 period_drops=0 violations=0
+Gr(18,24) short=22 R=244 max_states=29168 states=220822 base=98071 short_states=59 short_base=7 period_drops=0 violations=0
+Gr(20,24) short=6 R=66 max_states=2896 states=10227 base=4561 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(21,24) short=1 R=8 max_states=204 states=204 base=120 short_states=0 short_base=0 period_drops=0 violations=0
+Gr(22,24) short=1 R=12 max_states=144 states=144 base=78 short_states=0 short_base=0 period_drops=0 violations=0
+TOTAL n=2..24 grassmannians=276 short_diagrams=857 states=11000123 base=5858268 short_states=500 short_base=79 period_drops=0 violations=0
+DONE
