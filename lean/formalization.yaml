@@ -1,0 +1,402 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Canonical staircase reduction, residual category generation, and conditional fullness for Grassmannians"
+  description: >-
+    Formalizes in Lean 4 (Mathlib v4.35.0) all 48 signed Lean declarations for
+    D. Goel, "Fonarev's (2013) Fullness Conjecture Proved for Every
+    Grassmannian" (v2, Concept DOI 10.5281/zenodo.25337137, version v2 DOI
+    10.5281/zenodo.25459081, December 20, 2026). The 48 standalone declarations
+    in RegistryChallenge split into 32 unconditional results (31 combinatorial,
+    weight, and counting declarations plus 1 unconditional categorical
+    deduction prop_3_1_generates requiring no named external input and no field
+    linearity) and 16 conditional categorical declarations on an abstract
+    triangulated category C with an object family E : Finset ℤ → C.
+    Unconditionally, Lean proves the periodic-set / Young-diagram model
+    (Lemma 2.2, including the binom(n, k) count of periodic sets / generator
+    indices), closure of the invariant box, lowSet monotonicity along HEAD
+    edges (L(Y) ⊆ L(X)) and restricted below min X along TAIL edges
+    (L(Y) ∩ [0, min X - 1] ⊆ L(X)), strict increase of the Lyapunov triple
+    between successive HEAD vertices (directly or through TAIL vertices), and
+    finiteness and acyclicity of the canonical staircase reduction graph with
+    BASE sinks (Theorem 2.3(1)-(4)), the weight argument of Lemma 3.0 from
+    necessary Weyl inequalities (3.0) and Borel-Weil-Bott
+    nonsingularity/inversion conditions (IsBottWeight), Section 4 suffix
+    preservation on reachable vertices and suffixSet (lemma_4_1,
+    lemma_4_1_invariant), period strict increase whenever gen n X != Z₀ on
+    reachable vertices under c_max = n - p (prop_4_2) or ExtremalBlock
+    (prop_4_3), and on the full blockSet under ExtremalBlock
+    (prop_4_3_invariant),
+    unconditional a* = 0 lexicographic dominance for reachable BASE vertices
+    allowing equality with the starting diagram (prop_4_4), prime-block
+    classification on the covered families Covered k n (gcd(k, n) prime or 1,
+    min(k, n - k) in {1, 2, 3, 4, 5, 6, 7, 9}, or n <= 19; Lemma 5.1 and
+    thm_1_1_base_trichotomy), and the Möbius residual length formula R_{k,n} on
+    residualIndex k n (residual_length). Conditionally on subsets of 8 explicit
+    published inputs (StaircaseInput, KapranovGeneration, KapranovVanishing,
+    KapranovExceptional, BorelWeilBottInput, ShortExtInput, SerreInput, and
+    TwistInput), Lean proves: Theorem 1.1(1) fullness and phantom vanishing for
+    all 1 <= k < n from StaircaseInput and KapranovGeneration alone; Lemma 3.0
+    for Ext groups, residual object existence given a resolved short diagram
+    satisfying ShortDiagramsProperty (residual_object_exists), Proposition
+    3.1(1)-(2), Proposition 3.2(1)-(2) (for distinct short diagrams ν != μ with
+    0 <= j < o(ν) and, in part (2), the alternatives j >= 1, o(μ) + o(ν) < n,
+    or ν not contained in μ), and Theorem 1.2(1) categorical boundary chopping;
+    Corollary 1.3 ShortDiagramsProperty for a single short diagram μ of an
+    arbitrary Grassmannian when μ and every short diagram of strictly larger
+    period satisfy c_max = n - p or ExtremalBlock; and for every covered family
+    Covered k n, the Short Diagrams Conjecture (thm_1_1_short_diagrams),
+    generation of residualCategory by a completely orthogonal exceptional
+    collection on residualIndex k n (thm_1_1_residual, paired with
+    residual_length), trivial Serre functor as natural k-linear Hom/dual-Hom
+    isomorphisms (thm_1_1_serre), and objectwise cyclic left-mutation
+    polarization (polarization_step, polarization_wrap). Among the 16
+    conditional categorical declarations, 7 assume [Field 𝕜] [Linear 𝕜 C]
+    (with thm_1_1_serre also assuming [∀ m : ℤ, (shiftFunctor C m).Linear 𝕜])
+    and 9 require only a preadditive triangulated category; across all 17
+    declarations in section Derived (including unconditional
+    prop_3_1_generates), 7 require field linearity and 10 do not. SerreInput is
+    used only in prop_3_2_second and thm_1_2_1. On configurations X with k
+    elements and span less than n (IsConfig k n X), the intended external
+    geometric interpretation in D^b(Gr(k, n)) over an algebraically closed
+    field of characteristic 0 is E X = Σ^{α(X - min X)} U^*(min X) (zero
+    outside that domain). Lean does not construct D^b(Gr(k, n)) or jointly
+    instantiate the 8 external inputs in Mathlib v4.35.0; that geometric
+    realization is external. Five items from the paper are explicitly excluded:
+    exact staircase sequences (Proposition 2.1), admissibility in Proposition
+    3.1(2), K_0 and the D^b(k^{R_{k,n}}) equivalence, the objectwise Serre
+    clause of Corollary 1.3 outside the covered families, and Remark 1.4 /
+    Section 6 worked examples and computer search.
+  authors:
+    - "Dave Goel"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Dave Goel"
+
+classification:
+  arxiv: ["math.AG", "math.CO"]
+  msc2020: ["14F08", "14M15", "18G80", "05E10"]
+
+sources:
+  - title: "Fonarev's (2013) Fullness Conjecture Proved for Every Grassmannian"
+    authors:
+      - "Dave Goel"
+    id: "10.5281/zenodo.25337137"
+    type: "paper"
+    location: "https://doi.org/10.5281/zenodo.25459081"
+    relationship: "formalizes"
+    note: >-
+      Formalizes all 48 signed Lean declarations for public v2 (December 20,
+      2026; Concept DOI 10.5281/zenodo.25337137, v2 DOI
+      10.5281/zenodo.25459081): 31 unconditional combinatorial/weight/counting
+      declarations, 1 unconditional categorical deduction (prop_3_1_generates),
+      and 16 conditional categorical deductions from 8 explicit published
+      inputs. Excludes the 5 unformalized items (exact staircase sequences,
+      admissibility in Proposition 3.1(2), K_0 and D^b(k^{R_{k,n}})
+      equivalence, objectwise Serre clause of Corollary 1.3 outside Covered k
+      n, and Remark 1.4 / Section 6 examples and search) as well as the
+      external geometric construction of D^b(Gr(k, n)).
+    author_endorsement: "participated"
+  - title: "On the derived categories of coherent sheaves on some homogeneous spaces"
+    authors:
+      - "M. M. Kapranov"
+    id: "10.1007/BF01393744"
+    type: "paper"
+    location: "https://doi.org/10.1007/BF01393744"
+    relationship: "other"
+    note: >-
+      Explicit hypothesis source (not proved in Lean): Invent. Math. 92 (1988),
+      no. 3, 479-508; motivates KapranovGeneration, KapranovVanishing, and
+      KapranovExceptional for Schur bundles on Gr(k, n).
+    author_endorsement: "not-contacted"
+  - title: "Eigenvalues, invariant factors, highest weights, and Schubert calculus"
+    authors:
+      - "W. Fulton"
+    id: "10.1090/S0273-0979-00-00865-X"
+    type: "paper"
+    location: "https://doi.org/10.1090/S0273-0979-00-00865-X"
+    relationship: "other"
+    note: >-
+      Explicit hypothesis source (not proved in Lean): Bull. Amer. Math. Soc.
+      (N.S.) 37 (2000), no. 3, 209-249; supplies the necessary Weyl
+      tensor-product inequalities (3.0) encoded inside IsBottWeight /
+      BorelWeilBottInput.
+    author_endorsement: "not-contacted"
+  - title: "Minimal Lefschetz decompositions of the derived categories for Grassmannians"
+    authors:
+      - "A. V. Fonarev"
+    id: "10.4213/im7930"
+    type: "paper"
+    location: "https://doi.org/10.4213/im7930"
+    relationship: "other"
+    note: >-
+      Explicit hypothesis source (not proved in Lean): Izv. Math. 77 (2013),
+      no. 5, 1044-1065 (arXiv:1108.2292); Proposition 5.3 motivates
+      StaircaseInput, Section 2.2 Borel-Weil-Bott on Gr(k, n) motivates
+      BorelWeilBottInput, and Lemma 5.1 motivates ShortExtInput.
+    author_endorsement: "not-contacted"
+  - title: "On residual categories for Grassmannians"
+    authors:
+      - "A. Kuznetsov"
+      - "M. Smirnov"
+    id: "10.1112/plms.12294"
+    type: "paper"
+    location: "https://doi.org/10.1112/plms.12294"
+    relationship: "other"
+    note: >-
+      Explicit hypothesis source (not proved in Lean): Proc. Lond. Math. Soc.
+      (3) 120 (2020), no. 5, 617-641 (arXiv:1802.08097); Proposition 4.10
+      motivates StaircaseInput and Section 4.1 motivates ShortExtInput.
+    author_endorsement: "not-contacted"
+  - title: "Derived categories of Grassmannians: a survey"
+    authors:
+      - "A. V. Fonarev"
+    id: "10.4213/rm10188e"
+    type: "paper"
+    location: "https://doi.org/10.4213/rm10188e"
+    relationship: "other"
+    note: >-
+      Explicit hypothesis source (not proved in Lean): Russian Math. Surveys
+      79 (2024), no. 5, 807-845 (arXiv:2407.07455); Proposition 2.11 motivates
+      StaircaseInput.
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/david44hello/paper_residual-category-conjecture-grassmannians/tree/d4de2416642d9e096927b91c0790c03ce930e6da"
+    relationship: "builds-on"
+    note: >-
+      Reuses the complete 48-theorem ResidualGrassmannian proof library from
+      the public v2 commit d4de2416642d9e096927b91c0790c03ce930e6da. Adds a
+      standalone Mathlib-only RegistryChallenge.lean and a
+      RegistrySolution.lean importing the published proof library privately,
+      pure Apache-2.0 packaging (excluding paper/ and search/), and
+      docstring/guide precision updates clarifying the configuration domain of
+      E X, necessary-condition direction of IsBottWeight, exact field-linearity
+      requirements, and v2 TeX line references.
+
+status:
+  scope: >-
+    Formalizes all 48 signed Lean declarations in standalone Mathlib-only
+    RegistryChallenge.lean (with 48 intentional sorry placeholders checked by
+    Comparator against RegistrySolution.lean, which privately imports
+    ResidualGrassmannian and contains zero sorry): 31 unconditional
+    combinatorial, weight, and counting declarations (Sections 2, 4, 5, Lemma
+    3.0 weight argument, and residual_length on residualIndex k n), 1
+    unconditional categorical deduction (prop_3_1_generates, requiring no named
+    external input and no field linearity), and 16 conditional categorical
+    deductions in section Derived (7 requiring [Field 𝕜] [Linear 𝕜 C], with
+    thm_1_1_serre also requiring linear shifts, and 9 requiring only a
+    preadditive triangulated category; across all 17 declarations in section
+    Derived, 7 require field linearity and 10 do not; SerreInput is used only
+    in prop_3_2_second and thm_1_2_1). Theorem 1.1(1) fullness and phantom
+    vanishing hold for all 1 <= k < n from StaircaseInput and
+    KapranovGeneration alone. Theorem 1.1(2) results hold on the covered
+    families Covered k n (gcd(k, n) prime or 1, min(k, n - k) in
+    {1, 2, 3, 4, 5, 6, 7, 9}, or n <= 19). Constructing D^b(Gr(k, n)) and
+    jointly instantiating the 8 published inputs lie outside Lean. Explicitly
+    excluded: (1) exact staircase sequences (Proposition 2.1), (2)
+    admissibility in Proposition 3.1(2), (3) K_0 and the derived equivalence
+    with D^b(k^{R_{k,n}}), (4) the objectwise Serre clause of Corollary 1.3
+    outside Covered k n, and (5) Remark 1.4 and Section 6 worked examples and
+    computer search.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Anthropic Claude"
+        - "OpenAI Codex"
+        - "Google Gemini"
+      framework: "Lean 4 / Lake / Mathlib v4.35.0"
+      tool_setup: >-
+        Under Dave Goel's supervision: (1) the underlying ResidualGrassmannian
+        proof library (48 declarations) was formalized and independently
+        cold-built, checked with lake comparator (standard, paranoid, and
+        nanoda 0.4.32), and audited for statement and scope fidelity; (2) this
+        packaging and documentation revision (adding a standalone Mathlib-only
+        RegistryChallenge.lean and a RegistrySolution.lean importing the
+        published proof library privately) was assembled by a Google Gemini
+        packaging session and independently verified (cold build, Verso render
+        size check, lake comparator with nanoda 0.4.32 and con-ron, negative
+        control, and separate read-only scope and statement review) by separate
+        verification and reading sessions.
+      prompting_notes: >-
+        Iterative statement-lock audit, standalone Mathlib-only Challenge and
+        private-import Solution packaging of all 48 theorems, and independent
+        mechanical and mathematical checks against pinned Mathlib v4.35.0.
+  notes: >-
+    Dave Goel supervised the formalization and assumes responsibility for it.
+    Authoring, packaging, independent verification, and independent reading
+    roles were separated as described above.
+
+fidelity:
+  divergences: >-
+    (1) Mathlib v4.35.0 lacks D^b(Coh(Gr(k, n))), tautological Schur bundles,
+    Borel-Weil-Bott, and Kapranov's theorem; therefore the 17 categorical
+    theorems in section Derived are stated for an abstract triangulated
+    category C with E : Finset ℤ → C and explicit published input predicates,
+    leaving geometric realization of D^b(Gr(k, n)) external.
+    (2) Lean indexes E over all finite subsets of ℤ (and TwistInput.obj
+    quantifies over all X : Finset ℤ); the external Schur-bundle formula
+    E X = Σ^{α(X - min X)} U^*(min X) applies on configurations X with k
+    elements and span less than n (IsConfig k n X), with zero outside that
+    domain. TwistInput assumes no functorial group law on Θ.
+    (3) IsBottWeight encodes necessary Weyl (3.0) and Borel-Weil-Bott
+    nonsingularity/inversion conditions only; satisfying IsBottWeight alone
+    does not realize a tensor constituent.
+    (4) IsResidualObject characterizes F_ν^j as any object sitting in both
+    distinguished triangles (3.1) and (3.2); uniqueness up to isomorphism is
+    not formalized as a Lean lemma.
+    (5) HasTrivialSerreFunctor states natural k-linear isomorphisms
+    (X ⟶ Y) ≃ₗ[𝕜] Module.Dual 𝕜 (Y ⟶ X) on residualCategory (requiring k-linear
+    shifts in thm_1_1_serre), rather than an equivalence with D^b of points.
+    (6) polarization_step and polarization_wrap state objectwise left-mutation
+    relations on supplied residual objects; no global polarization endofunctor
+    is constructed.
+    (7) cor_1_3 directly proves ShortDiagramsProperty; orthogonal exceptional
+    subcollection and objectwise cyclic polarization follow from
+    residual_object_exists, prop_3_1_*, and polarization_step/wrap, while the
+    objectwise Serre clause of Corollary 1.3 outside Covered k n is excluded.
+    (8) Decompositions in Section 3 are proved directly inside generated
+    triangulated subcategories without admissibility (Proposition 3.1(2)
+    admissibility is excluded); complete orthogonality, residual generation,
+    trivial Serre functor, and polarization are proved directly in Lean rather
+    than quoted from Kuznetsov-Smirnov.
+    (9) Exact staircase sequences (Proposition 2.1), K_0 and D^b(k^{R_{k,n}})
+    equivalence, and Remark 1.4 / Section 6 worked examples and computer search
+    are excluded.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Google Gemini"
+    - "OpenAI Codex"
+  notes: >-
+    Independent technical verification and independent read-only statement and
+    scope checks were performed on the exact packaged revision, including cold
+    lake build, check.sh, Verso render size verification (< 8 MiB), sandboxed
+    lake comparator with nanoda 0.4.32 and con-ron, a negative control with a
+    mutated definition, #print axioms purity on [propext, Classical.choice,
+    Quot.sound], and full line-by-line review of all 48 declarations against
+    the v2 manuscript. No external human peer review is claimed.
+
+alignment:
+  namespace: "ResidualGrassmannian.Registry"
+  statements:
+    - source: "Section 1, Section 2.2, Lemma 2.2 (v2 lines 56-65, 175-183, 202-247)"
+      lean: "ResidualGrassmannian.Registry.lex_iff_parts_lex, parts_bijOn, cyclicShift_translate, window_gen, lemma_2_2_1_upper, lemma_2_2_1_minLex, lemma_2_2_1_generators, lemma_2_2_1_card, lemma_2_2_2_right, lemma_2_2_2_left, lemma_2_2_3_left, lemma_2_2_3_right"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: >-
+        Unconditional finite-set, periodic-set, height-profile, and
+        lexicographic-shift foundations for 1 <= k < n (lemma_2_2_1_card needs
+        0 < n; lemma_2_2_3_left/right hold for arbitrary finite sets of ℤ).
+    - source: "Section 2.3 and Theorem 2.3(1)-(4) combinatorial part (v2 lines 259-295)"
+      lean: "ResidualGrassmannian.Registry.diagram_inBox, window_property, thm_2_3_1, thm_2_3_2_head, thm_2_3_2_tail, thm_2_3_3_edge, thm_2_3_3_path, thm_2_3_4_dag"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: >-
+        Unconditional for all 1 <= k < n: diagrams lie in InBox, box closure
+        under Edge, lowSet monotonicity along HEAD edges (L(Y) ⊆ L(X)) and
+        restricted below min X along TAIL edges (L(Y) ∩ [0, min X - 1] ⊆ L(X)),
+        strict increase of the Lyapunov triple between successive HEAD vertices
+        (directly or through TAIL vertices), and finiteness/acyclicity of the
+        reduction graph with precisely BASE sinks.
+    - source: "Theorem 1.1(1) and Theorem 2.3(4) fullness (v2 lines 109-116, 277-295)"
+      lean: "ResidualGrassmannian.Registry.thm_1_1_fullness, thm_1_1_phantom"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: >-
+        Proved for all 1 <= k < n in any preadditive triangulated category C
+        (no field linearity required) from StaircaseInput and
+        KapranovGeneration alone via reverse topological induction on the
+        finite DAG. Geometric realization of D^b(Gr(k, n)) is external.
+    - source: "Lemma 3.0 weight argument and Ext vanishing (v2 lines 337-385, eq. (3.0) line 359)"
+      lean: "ResidualGrassmannian.Registry.lemma_3_0, lemma_3_0_ext"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: >-
+        lemma_3_0 is unconditional for 1 <= k < n, 0 < t < n, minimal upper
+        triangular A, B, and IsBottWeight (necessary Weyl + BWB conditions);
+        lemma_3_0_ext deduces the same conclusion from BorelWeilBottInput in
+        any preadditive triangulated category C (1-dimensionality in part (2)
+        is supplied separately by ShortExtInput).
+    - source: "Section 3.1 and Proposition 3.1(1)-(3) (v2 lines 386-418)"
+      lean: "ResidualGrassmannian.Registry.residual_object_exists, prop_3_1_residual, prop_3_1_exceptional, prop_3_1_orthogonal, prop_3_1_generates"
+      module: "RegistryChallenge"
+      status: "partial"
+      note: >-
+        Given a resolved short diagram satisfying ShortDiagramsProperty,
+        residual_object_exists constructs F_ν^j satisfying both triangles
+        (3.1)-(3.2) for 0 <= j < o(ν); Proposition 3.1 proves membership in
+        residualCategory, exceptionality, complete orthogonality in both index
+        orders, and generation (prop_3_1_generates is unconditional, needing no
+        named external input and no field linearity). Admissibility in
+        Proposition 3.1(2) and uniqueness up to isomorphism are excluded.
+    - source: "Proposition 3.2(1)-(2) and Theorem 1.2(1) / Proposition 3.3 (v2 lines 135-145, 438-535)"
+      lean: "ResidualGrassmannian.Registry.prop_3_2_first, prop_3_2_second, thm_1_2_1"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: >-
+        Proves complete Hom-vanishing for distinct short diagrams ν != μ with
+        0 <= j < o(ν) (prop_3_2_second assuming one of the three alternatives
+        j >= 1, o(μ) + o(ν) < n, or ν not contained in μ) and categorical
+        boundary-chopping reduction for short diagrams; SerreInput is used only
+        in prop_3_2_second and thm_1_2_1 (for the ν not-contained-in μ branch).
+    - source: "Section 4 and Theorem 1.2(2)-(3) (v2 lines 146-159, 537-678)"
+      lean: "ResidualGrassmannian.Registry.startVertex_head, lemma_4_1, prop_4_2, prop_4_3, lemma_4_1_invariant, prop_4_3_invariant, prop_4_4"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: >-
+        Unconditional for all 1 <= k < n and all short periodic sets Z₀:
+        starting HEAD vertex (startVertex_head), suffix preservation on
+        reachable vertices (lemma_4_1) and on the full invariant set suffixSet
+        (lemma_4_1_invariant), strict period increase whenever gen n X != Z₀ on
+        reachable vertices under cMax = n - p (prop_4_2) or ExtremalBlock
+        (prop_4_3) and on the full invariant blockSet under ExtremalBlock
+        (prop_4_3_invariant), and unconditional a* = 0 lexicographic dominance
+        for reachable BASE vertices allowing equality with the starting diagram
+        B = window n Z₀ 0 (prop_4_4).
+    - source: "Section 5 and Lemma 5.1 (v2 lines 702-781)"
+      lean: "ResidualGrassmannian.Registry.lemma_5_1, thm_1_1_base_trichotomy"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: >-
+        Unconditional for all 1 <= k < n satisfying Covered k n (gcd(k, n)
+        prime or 1, min(k, n - k) in {1, 2, 3, 4, 5, 6, 7, 9}, or n <= 19):
+        every short diagram satisfies cMax = n - p or ExtremalBlock, giving the
+        BASE vertex trichotomy (original diagram, full period n, or short
+        period q > p with p + q < n).
+    - source: "Corollary 1.3 (v2 lines 161-163)"
+      lean: "ResidualGrassmannian.Registry.cor_1_3"
+      module: "RegistryChallenge"
+      status: "partial"
+      note: >-
+        Directly proves ShortDiagramsProperty for a single short diagram μ of
+        any Gr(k, n) when μ and every short diagram of strictly larger period
+        satisfy c_max = n - p or ExtremalBlock as alternatives; orthogonal
+        exceptional subcollection and objectwise cyclic mutation follow from
+        residual_object_exists, prop_3_1_*, and polarization_step/wrap. The
+        objectwise Serre clause outside Covered k n is excluded.
+    - source: "Theorem 1.1(2) Short Diagrams, Residual Category, Length R_{k,n}, Trivial Serre, and Polarization (v2 lines 82-87, 117-131, 780-784)"
+      lean: "ResidualGrassmannian.Registry.thm_1_1_short_diagrams, thm_1_1_residual, residual_length, thm_1_1_serre, polarization_step, polarization_wrap"
+      module: "RegistryChallenge"
+      status: "partial"
+      note: >-
+        Under Covered k n, proves ShortDiagramsProperty for all short diagrams,
+        generation of residualCategory by a completely orthogonal exceptional
+        family indexed by residualIndex k n (whose cardinality equals the
+        Möbius formula R_{k,n} proved unconditionally in residual_length),
+        HasTrivialSerreFunctor (assuming k-linear shifts), and objectwise
+        left-mutation cyclic polarization (no global endofunctor constructed).
+        Excludes K_0 and the derived equivalence with D^b(k^{R_{k,n}});
+        geometric realization of D^b(Gr(k, n)) is external.
+
+acknowledgements: >-
+  Built on Lean 4 and Mathlib (v4.35.0). Uses explicit published hypotheses
+  from M. M. Kapranov (1988), W. Fulton (2000), A. V. Fonarev (2013, 2024),
+  and A. Kuznetsov and M. Smirnov (2020).
