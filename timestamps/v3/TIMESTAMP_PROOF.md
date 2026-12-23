@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 16:31:56 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `00b6503df80e97e9b173e35e31564ed9efe77ca041413dc2c011d1f986a47570`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 16:31:55 UTC** (signed by DigiCert, serial `0xF8001B7593E0C3A7863E82A60658EA5F`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 16:31 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC** (block hash `0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -20,8 +20,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `00b6503df80e97e9b173e35e31564ed9efe77ca041413dc2c011d1f986a47570`) at **`2026-12-23 16:31:55 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `residual_category_conjecture_grassmannians_v3_frozen.pdf.tsr` certifies `residual_category_conjecture_grassmannians_v3_frozen.pdf` (SHA-256 `5d579b0d1ad5941f7f84eff8eec50a77c39353aa698f46e9a78c825ea93517ef`) at **`2026-12-23 16:31:55 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `00b6503df80e97e9b173e35e31564ed9efe77ca041413dc2c011d1f986a47570`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:31 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `residual_category_conjecture_grassmannians_v3_frozen.pdf.ots` certifies `residual_category_conjecture_grassmannians_v3_frozen.pdf` (SHA-256 `5d579b0d1ad5941f7f84eff8eec50a77c39353aa698f46e9a78c825ea93517ef`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:31 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `00b6503df80e97e9b173e35e31564ed9efe77ca041413dc2c011d1f986a47570`) — **Confirmed in Bitcoin block #981332 at `2026-12-23 18:01:27 UTC`** (block `0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0`).
+- **OpenTimestamps (`.ots`):** `residual_category_conjecture_grassmannians_v3_frozen.pdf.ots` certifies `residual_category_conjecture_grassmannians_v3_frozen.pdf` (SHA-256 `5d579b0d1ad5941f7f84eff8eec50a77c39353aa698f46e9a78c825ea93517ef`) — **Confirmed in Bitcoin block #981332 at `2026-12-23 18:01:27 UTC`** (block `0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25573067
